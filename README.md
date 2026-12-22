@@ -86,4 +86,4 @@ Python, NumPy, pandas, scikit-learn, XGBoost, matplotlib, joblib.
 
 ## 30-second summary
 
-"I built a model that predicts which cedents will leave a reinsurer at treaty renewal. On synthetic data with about 22% churn, accuracy was misleading, so I focused on recall and used cross-validation to compare Logistic Regression, Random Forest and XGBoost. The key step was turning probabilities into decisions using cost: a rule that flags a cedent when its probability times its margin exceeds the cost of acting cut total cost from 136.9 to 44.9 million, compared with 65.5 for a single threshold."
+"A model that predicts which cedents will leave a reinsurer at treaty renewal. On synthetic data with about 22% churn, accuracy was misleading, so I focused on recall and used cross-validation to compare Logistic Regression, Random Forest and XGBoost. The key step was turning probabilities into decisions using cost: a rule that flags a cedent when its probability times its margin exceeds the cost of acting cut total cost from 136.9 to 44.9 million, compared with 65.5 for a single threshold."
